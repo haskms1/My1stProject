@@ -12,7 +12,7 @@ public class Student {
         this.gpa = 0.0;
         this.credits = 0;
     }
-//setterler//
+
     public String getName() {
         return name;
     }
@@ -33,7 +33,7 @@ public class Student {
     public int getCredits() {
         return credits;
     }
-//ерроры или зисюыщьуерштп (сетнпа, сеткредит, адкредитс, апгрейдкредит, хоноре мен тустринг)
+
     public void setGpa(double gpa) {
         if (gpa >= 0.0 && gpa <= 4.0) {
             this.gpa = gpa;
