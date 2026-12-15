@@ -34,12 +34,13 @@ getTopStudent(Student[] arr) - find the students with the highest gpa.
 ---countHonors(Students[] arr) - count students honors.
 ---totalCredits(Student[] arr) - summarize the credits of all the students.
 
-## C) How to complete and Run
-![javac *.java](docs/screenshots1/output.png)
+## C) Instructions to Compile and Run
+--javac *.java
+--java Main
 
 ## D) Screenshots
 ![Taap!](docs/screenshots/output.png)
 
-## E) Reflection
+## E) Reflection Section
 I learned how to built a program using classes and objects. Also, i learned how to use one class into another class.
 ---The most challenge part for me was working with arrays(null, must to check...) and sometimes syntax ERRORs.
