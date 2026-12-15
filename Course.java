@@ -15,7 +15,7 @@ public class Course{
         return instructor;
     }
     
-    public void addstudent(Student s, int index){
+    public void addStudent(Student s, int index){
         if (index >= 0 && index < students.length){
             students[index] = s;
         } else {
