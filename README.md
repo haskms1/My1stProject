@@ -9,7 +9,7 @@ The purpose of the program is to practice OOP. In this project i used topics tha
 ###--- Data types: String, Int, Double, Boolean.
 ###--- Conditions and Loop: If, Else-If, For.
 ###--- Arrays: I used in Main, Student, Course.
-###--- Composition: Course contains Student objects.
+###--- Composition: Course has an array of Student objects inside it.
 
 ## B) Class Descriptions
 1. Student class:
