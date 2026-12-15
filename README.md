@@ -1,15 +1,15 @@
 # Assignment_01 OOP
 ## A) Project Overview
-This project is simple and small Java programm. As you can see it includes 3 classes:
+This project is simple and small Java programm. It includes 3 classes:
 1. Student - Stores information of students.
 2. Course - stores the course information and an array fo students.
 3. Main - main program that tests other two classes.
 
 The purpose of the program is to practice OOP. In this project i used topics that we learned in Practice and Lecture classes:
---- Data types: String, Int, Double, Boolean.
---- Conditions and Loop: If, Else-If, For.
---- Arrays: I used in Main, Student, Course.
---- Composition: Course contains Student objects.
+###--- Data types: String, Int, Double, Boolean.
+###--- Conditions and Loop: If, Else-If, For.
+###--- Arrays: I used in Main, Student, Course.
+###--- Composition: Course contains Student objects.
 
 ## B) Class Descriptions
 1. Student class:
@@ -41,5 +41,5 @@ getTopStudent(Student[] arr) - find the students with the highest gpa.
 ![Taap!](docs/screenshots/output.png)
 
 ## E) Reflection
-I learned how to built a program using classes and objects. Also, i learned how to use one class in another class with connecting them.
----The most challenge part for me was working with arrays(null, must to check...) and sometimes  syntax ERRORs.
+I learned how to built a program using classes and objects. Also, i learned how to use one class into another class.
+---The most challenge part for me was working with arrays(null, must to check...) and sometimes syntax ERRORs.
