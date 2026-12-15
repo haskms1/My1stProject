@@ -14,7 +14,7 @@ public class Course{
     public String getInstructor(){
         return instructor;
     }
-    //3 оператиондар студент косу потом орташагпа потом кредиты коп студент бишара бля тустринг деген чзх
+    
     public void addstudent(Student s, int index){
         if (index >= 0 && index < students.length){
             students[index] = s;
