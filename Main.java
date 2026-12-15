@@ -23,7 +23,7 @@ public class Main {
             sum = sum + arr[i].getCredits();
         }
         return sum;
-    }//упдэйт гпа мен кредит косу и студенты наме магор
+    }
     public static void main(String[] args){
         Student s1 = new Student("Aigerim Nurlan", 1, "Data Science");
         Student s2 = new Student("Madiyar Omarkhan", 2, "Electronic Engineering");
@@ -44,7 +44,7 @@ public class Main {
 
         s5.updateGPA(3.8);
         s5.addCredits(20);
-//studenty chototam toString() tar
+
         System.out.println("-------Students-------");
         System.out.println(s1.toString());
         System.out.println(s2.toString());
@@ -58,21 +58,21 @@ public class Main {
         all[2] = s3;
         all[3] = s4;
         all[4] = s5;
-//\n na every src ili kak tam to say
+
         System.out.println("\n-------TOPTOPTOPTOPTOPT-------");
         Student top = getTopStudent(all);
         System.out.println("Top student:" + top.getName());
         System.out.println("GPA " + top.getGpa());
         System.out.println("Honors students:" + countHonors(all));
         System.out.println("Total credits:" + totalCredits(all));
-//курсыы сурк1 нью курс 12 шндеч
+
         Course course1 = new Course("Object Oriented Programming", "Madina", 5);
         course1.addstudent(s1, 0);
         course1.addstudent(s2, 1);
         course1.addstudent(s3, 2);
         course1.addstudent(s4, 3);
         course1.addstudent(s5, 4);
-        //авераге мен ьаксимум кредитс
+        
         System.out.println("\n-------Course-------");
         System.out.println(course1.toString());
         System.out.println("Average GPA:" + course1.courseAverageGPA());
