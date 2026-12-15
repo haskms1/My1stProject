@@ -59,7 +59,7 @@ public class Main {
         all[3] = s4;
         all[4] = s5;
 
-        System.out.println("\n-------TOPTOPTOPTOPTOPT-------");
+        System.out.println("\n-------Array-------");
         Student top = getTopStudent(all);
         System.out.println("Top student:" + top.getName());
         System.out.println("GPA " + top.getGpa());
@@ -67,11 +67,11 @@ public class Main {
         System.out.println("Total credits:" + totalCredits(all));
 
         Course course1 = new Course("Object Oriented Programming", "Madina", 5);
-        course1.addstudent(s1, 0);
-        course1.addstudent(s2, 1);
-        course1.addstudent(s3, 2);
-        course1.addstudent(s4, 3);
-        course1.addstudent(s5, 4);
+        course1.addStudent(s1, 0);
+        course1.addStudent(s2, 1);
+        course1.addStudent(s3, 2);
+        course1.addStudent(s4, 3);
+        course1.addStudent(s5, 4);
         
         System.out.println("\n-------Course-------");
         System.out.println(course1.toString());
